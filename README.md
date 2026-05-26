@@ -92,6 +92,7 @@ Vulnerability Databases are the first place to start your day as a security prof
 * http://www.vupen.com/english/security-advisories/
 * http://www.vupen.com/blog/
 * http://cvedetails.com/
+* https://labs.jamessawyer.co.uk/cves/ - Search public GitHub proof-of-concept repositories by CVE identifier.
 * http://www.rapid7.com/vulndb/index.jsp
 * http://oval.mitre.org/
 * http://sploitus.com/
