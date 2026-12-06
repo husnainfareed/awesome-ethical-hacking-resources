@@ -96,6 +96,7 @@ Vulnerability Databases are the first place to start your day as a security prof
 * http://oval.mitre.org/
 * http://sploitus.com/
 * http://cxsecurity.com/
+* [CISA KEV and NVD CVE Vulnerability MCP](https://github.com/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp) - Open-source Model Context Protocol server for live CISA Known Exploited Vulnerabilities and NVD CVE lookups with zero API keys.
 
 ### Malware Analysis
 Name    |    Description
