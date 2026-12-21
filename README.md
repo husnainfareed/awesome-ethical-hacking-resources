@@ -60,6 +60,7 @@ Name  |  Description
 [Pentest-Ground](https://pentest-ground.com/) | Pentest Ground is a free playground with deliberately vulnerable web applications and network services.
 [pwn.guide](https://pwn.guide/) | A cybersecurity education website, offering about 100 tutorials, ranging from web, wireless... hacking to defense tutorials & forensics. Offers free plan.
 [HTB Writeups](https://github.com/momenbasel/htb-writeups) | The most comprehensive collection of Hack The Box writeups on GitHub - 500+ machines, 400+ challenges, ProLabs, Sherlocks (DFIR), endgames, and CTF events with full walkthroughs.
+[Ethical Hacking Roadmap](https://github.com/virtualtradrs/ethical-hacking-roadmap) | A free, step-by-step learning path from OS, networking and Linux basics through hands-on labs and responsible disclosure to a first security role, with hand-checked resources and a clear goal for every stage.
 
 ### Off-Line
 Name  |  Description
