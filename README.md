@@ -60,6 +60,7 @@ Name  |  Description
 [Pentest-Ground](https://pentest-ground.com/) | Pentest Ground is a free playground with deliberately vulnerable web applications and network services.
 [pwn.guide](https://pwn.guide/) | A cybersecurity education website, offering about 100 tutorials, ranging from web, wireless... hacking to defense tutorials & forensics. Offers free plan.
 [HTB Writeups](https://github.com/momenbasel/htb-writeups) | The most comprehensive collection of Hack The Box writeups on GitHub - 500+ machines, 400+ challenges, ProLabs, Sherlocks (DFIR), endgames, and CTF events with full walkthroughs.
+[VibeHacking](https://github.com/lsszz2100/VibeHacking) | Open-source AI-era security curriculum with a free browser terminal wargame (5 layers, 4,375 challenges).
 
 ### Off-Line
 Name  |  Description
